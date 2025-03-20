@@ -1,0 +1,55 @@
+.elementor-9446 .elementor-element.elementor-element-845426b:not(.elementor-motion-effects-element-type-background),
+.elementor-9446 .elementor-element.elementor-element-845426b>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+    background-color: #0D401C;
+}
+
+.elementor-9446 .elementor-element.elementor-element-845426b>.pxl-section-bg-parallax-outer>.pxl-section-bg-parallax {
+    background-image: url(https://demo.7iquid.com/donalfarm/wp-content/uploads/2024/09/ft-shap-layer1.webp );
+    background-position: center right;
+    background-size: auto;
+    opacity: 5%;
+}
+
+.elementor-9446 .elementor-element.elementor-element-845426b {
+    transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+    padding: 50px 0px 50px 0px;
+}
+
+.elementor-9446 .elementor-element.elementor-element-845426b>.elementor-background-overlay {
+    transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
+}
+
+.elementor-9446 .elementor-element.elementor-element-08f618e.elementor-column>.elementor-widget-wrap {
+    justify-content: center;
+}
+
+.elementor-9446 .elementor-element.elementor-element-65594d8 {
+    width: auto;
+    max-width: auto;
+}
+
+.elementor-9446 .elementor-element.elementor-element-65594d8 .pxl-search-field {
+    width: 570px;
+    background-color: #FFFFFF33;
+}
+
+.elementor-9446 .elementor-element.elementor-element-65594d8 .pxl-search-field:hover {
+    background-color: #FFFFFF;
+}
+
+.elementor-9446 .elementor-element.elementor-element-65594d8 .pxl-search-field::-webkit-input-placeholder {
+    color: #FFFFFF;
+}
+
+.elementor-9446 .elementor-element.elementor-element-65594d8 .pxl-search-field:hover::-webkit-input-placeholder {
+    color: #072010;
+}
+
+.elementor-9446 .elementor-element.elementor-element-65594d8 .pxl-search-wrap-wg .pxl-search-submit {
+    color: #FFFFFF;
+}
+
+.elementor-9446 .elementor-element.elementor-element-65594d8 .pxl-search-form:hover .pxl-search-submit,
+.elementor-9446 .elementor-element.elementor-element-65594d8 .pxl-search-wrap-wg .pxl-search-submit:hover {
+    color: #F8C32C;
+}
